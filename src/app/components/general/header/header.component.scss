@@ -16,6 +16,7 @@
     }
   }
   .menu-responsive {
+    display: none;
     position: fixed;
     top: 0px;
     bottom: 0px;
@@ -27,6 +28,10 @@
     visibility: visible;
     outline: 0px;
     transition: all 0.25s cubic-bezier(0.645, 0.045, 0.355, 1) 0s;
+  }
+
+  .menu-responsive.show {
+    display: block;
     li {
       a {
         display: flex !important;

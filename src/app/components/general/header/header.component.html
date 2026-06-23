@@ -56,7 +56,7 @@
     >
       <div [class.animate]="responsiveMenuVisible" class="hamburger-menu"></div>
     </div>
-    <div class="menu-responsive">
+    <div class="menu-responsive" [class.show]="responsiveMenuVisible">
       <aside
         [class.aside-show]="responsiveMenuVisible"
         [class.nav-shadow]="this.pageYPosition > 0"

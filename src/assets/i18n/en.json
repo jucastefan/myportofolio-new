@@ -6,12 +6,11 @@
   "Header.cvBtn": "Resume",
   "Header.cvName": "cv.pdf",
   "Banner.Pretitle": "Hello! My name is",
-  "Banner.Description": "Full‑stack developer with <span class='underline'>3 years</span> of experience building enterprise applications using <span class='underline'>Angular</span>, <span class='underline'>Node.js</span>, <span class='underline'>Express.js</span>, and <span class='underline'>Go</span>.",
+  "Banner.Description": " Full‑stack developer crafting fast, scalable, and elegant web applications. I build seamless user experiences with <span class='underline'>Angular</span>, and power them with robust backend systems in <span class='underline'>Node.js</span> and <span class='underline'>Go</span>. I turn complex problems into clean, maintainable solutions that actually scale.",
   "Banner.ActionBtn": "Get in touch",
   "AboutMe.Title": "About me",
   "AboutMe.Paragraphs": [
-    "Over the past <span class='underline'>3 years</span> as a Full-Stack Developer, I am working end‑to‑end on enterprise applications, developing <span class='underline'>backend APIs</span> and services. My toolkit includes frontend frameworks such as <span class='underline'>Angular</span> , and backend stacks like <span class='underline'>Node.js, Express.js, and Go</span>",
-    "My approach emphasizes scalable, maintainable systems. I optimize performance, enforce reusable patterns, and prioritize clean code."
+    "I enjoy creating systems that feels good to use. Whether I’m designing an API or polishing an UI flow, I’m all about making the experience simple, reliable, and enjoyable for everyone involved."
   ],
   "Experience.Title": "Experience",
   "Experience.Jobs": [
@@ -97,6 +96,6 @@
   ],
   "Contact.Pretitle": "What’s Next",
   "Contact.Title": "Get in touch!",
-  "Contact.Content": "I’d be glad to connect if you’re interested in discussing new opportunities. Feel free to reach out—I'll respond as soon as I see your message. This is a clean, one‑page layout showcasing a brief profile and essential personal details.",
+  "Contact.Content": "I’d be glad to connect if you’re interested in discussing new opportunities. Feel free to reach out. I'll respond as soon as I see your message. This is a clean, one‑page layout showcasing a brief profile and essential personal details.",
   "Contact.Btn": "Say Hello"
 }
